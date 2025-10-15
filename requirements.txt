@@ -1,0 +1,9 @@
+# RT Feed Data Analyzer - Python Requirements
+# No external dependencies required - uses only Python standard library
+# Minimum Python version: 3.6
+
+# For development/testing (optional):
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
+
